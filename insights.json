@@ -1,0 +1,23 @@
+{
+  "total_quotes": 100,
+  "total_authors": 50,
+  "most_prolific_author": "Albert Einstein",
+  "quote_sales_correlation": NaN,
+  "top_cooccurring_tags": [
+    {
+      "tag1": "books",
+      "tag2": "reading",
+      "count": 4
+    },
+    {
+      "tag1": "friendship",
+      "tag2": "love",
+      "count": 3
+    },
+    {
+      "tag1": "inspirational",
+      "tag2": "life",
+      "count": 3
+    }
+  ]
+}

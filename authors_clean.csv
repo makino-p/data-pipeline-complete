@@ -1,0 +1,51 @@
+bio_url,name,born_date,born_location,age,country,region,author,quote_count
+http://quotes.toscrape.com/author/Albert-Einstein,Albert Einstein,1879-03-14,"in Ulm, Germany",147,Germany,Europe,Albert Einstein,10.0
+http://quotes.toscrape.com/author/J-K-Rowling,J.K. Rowling,1965-07-31,"in Yate, South Gloucestershire, England, The United Kingdom",60,The United Kingdom,Other,J.K. Rowling,9.0
+http://quotes.toscrape.com/author/Jane-Austen,Jane Austen,1775-12-16,"in Steventon Rectory, Hampshire, The United Kingdom",250,The United Kingdom,Other,Jane Austen,5.0
+http://quotes.toscrape.com/author/Marilyn-Monroe,Marilyn Monroe,1926-06-01,in The United States,100,in The United States,Other,Marilyn Monroe,7.0
+http://quotes.toscrape.com/author/Andre-Gide,André Gide,1869-11-22,"in Paris, France",156,France,Europe,André Gide,1.0
+http://quotes.toscrape.com/author/Thomas-A-Edison,Thomas A. Edison,1847-02-11,"in Milan, Ohio, The United States",179,The United States,Other,Thomas A. Edison,1.0
+http://quotes.toscrape.com/author/Eleanor-Roosevelt,Eleanor Roosevelt,1884-10-11,in The United States,141,in The United States,Other,Eleanor Roosevelt,2.0
+http://quotes.toscrape.com/author/Steve-Martin,Steve Martin,1945-08-14,"in Waco, Texas, The United States",80,The United States,Other,Steve Martin,1.0
+http://quotes.toscrape.com/author/Bob-Marley,Bob Marley,1945-02-06,"in Nine Mile, Saint Ann, Jamaica",81,Jamaica,Other,Bob Marley,3.0
+http://quotes.toscrape.com/author/Dr-Seuss,Dr. Seuss,1904-03-02,"in Springfield, MA, The United States",122,The United States,Other,Dr. Seuss,6.0
+http://quotes.toscrape.com/author/Douglas-Adams,Douglas Adams,1952-03-11,"in Cambridge, England, The United Kingdom",74,The United Kingdom,Other,Douglas Adams,1.0
+http://quotes.toscrape.com/author/Elie-Wiesel,Elie Wiesel,1928-09-30,"in Sighet, Romania",97,Romania,Other,Elie Wiesel,1.0
+http://quotes.toscrape.com/author/Friedrich-Nietzsche,Friedrich Nietzsche,1844-10-15,"in Röcken bei Lützen, Prussian Province of Saxony, Germany",181,Germany,Europe,Friedrich Nietzsche,1.0
+http://quotes.toscrape.com/author/Mark-Twain,Mark Twain,1835-11-30,"in Florida, Missouri, The United States",190,The United States,Other,Mark Twain,6.0
+http://quotes.toscrape.com/author/Allen-Saunders,Allen Saunders,1899-04-24,in The United States,127,in The United States,Other,Allen Saunders,1.0
+http://quotes.toscrape.com/author/Pablo-Neruda,Pablo Neruda,1904-07-12,"in Parral, Chile",122,Chile,Other,Pablo Neruda,1.0
+http://quotes.toscrape.com/author/Ralph-Waldo-Emerson,Ralph Waldo Emerson,1803-05-25,"in Boston, Massachusetts, The United States",223,The United States,Other,Ralph Waldo Emerson,2.0
+http://quotes.toscrape.com/author/Mother-Teresa,Mother Teresa,1910-08-26,"in Skopje, Macedonia, the Former Yugoslav Republic of",115,the Former Yugoslav Republic of,Other,Mother Teresa,2.0
+http://quotes.toscrape.com/author/Garrison-Keillor,Garrison Keillor,1942-08-07,"in Anoka, Minnesota, The United States",83,The United States,Other,Garrison Keillor,1.0
+http://quotes.toscrape.com/author/Jim-Henson,Jim Henson,1936-09-24,"in Greenville, Mississippi, The United States",89,The United States,Other,Jim Henson,1.0
+http://quotes.toscrape.com/author/Charles-M-Schulz,Charles M. Schulz,1922-11-26,"in Minneapolis, MN, The United States",103,The United States,Other,Charles M. Schulz,1.0
+http://quotes.toscrape.com/author/William-Nicholson,William Nicholson,1948-01-12,"in Lewes, Sussex, The United Kingdom",78,The United Kingdom,Other,William Nicholson,1.0
+http://quotes.toscrape.com/author/Jorge-Luis-Borges,Jorge Luis Borges,1899-08-24,"in Buenos Aires, Argentina",126,Argentina,Other,Jorge Luis Borges,1.0
+http://quotes.toscrape.com/author/George-Eliot,George Eliot,1819-11-22,"in South Farm, Arbury Hall, Nuneaton, Warwickshire, The United Kingdom",206,The United Kingdom,Other,George Eliot,1.0
+http://quotes.toscrape.com/author/George-R-R-Martin,George R.R. Martin,1948-09-20,"in Bayonne, New Jersey, The United States",77,The United States,Other,George R.R. Martin,2.0
+http://quotes.toscrape.com/author/C-S-Lewis,C.S. Lewis,1898-11-29,"in Belfast, Ireland",127,Ireland,Other,C.S. Lewis,5.0
+http://quotes.toscrape.com/author/Martin-Luther-King-Jr,Martin Luther King Jr.,1929-01-15,"in Atlanta, Georgia, The United States",97,The United States,Other,Martin Luther King Jr.,1.0
+http://quotes.toscrape.com/author/James-Baldwin,James Baldwin,1924-08-02,"in Harlem, New York, The United States",101,The United States,Other,James Baldwin,1.0
+http://quotes.toscrape.com/author/Haruki-Murakami,Haruki Murakami,1949-01-12,"in Kyoto, Japan",77,Japan,Other,Haruki Murakami,1.0
+http://quotes.toscrape.com/author/Alexandre-Dumas-fils,Alexandre Dumas-fils,1824-07-27,"in Paris, France",202,France,Europe,,
+http://quotes.toscrape.com/author/Stephenie-Meyer,Stephenie Meyer,1973-12-24,"in Connecticut, The United States",52,The United States,Other,Stephenie Meyer,1.0
+http://quotes.toscrape.com/author/Ernest-Hemingway,Ernest Hemingway,1899-07-21,"in Oak Park, Illinois, The United States",127,The United States,Other,Ernest Hemingway,2.0
+http://quotes.toscrape.com/author/Helen-Keller,Helen Keller,1880-06-27,"in Tuscumbia, Alabama, The United States",146,The United States,Other,Helen Keller,1.0
+http://quotes.toscrape.com/author/George-Bernard-Shaw,George Bernard Shaw,1856-07-26,"in Dublin, Ireland",170,Ireland,Other,George Bernard Shaw,1.0
+http://quotes.toscrape.com/author/Charles-Bukowski,Charles Bukowski,1920-08-16,"in Andernach, Germany",105,Germany,Europe,Charles Bukowski,2.0
+http://quotes.toscrape.com/author/Suzanne-Collins,Suzanne Collins,1962-08-11,"in Hartford, Connecticut, The United States",63,The United States,Other,Suzanne Collins,2.0
+http://quotes.toscrape.com/author/J-R-R-Tolkien,J.R.R. Tolkien,1892-01-03,"in Bloemfontein, Mangaung, Free State, South Africa",134,South Africa,Other,J.R.R. Tolkien,1.0
+http://quotes.toscrape.com/author/Alfred-Tennyson,Alfred Tennyson,1809-08-06,"in Somersby, Lincolnshire, The United Kingdom",217,The United Kingdom,Other,Alfred Tennyson,1.0
+http://quotes.toscrape.com/author/Terry-Pratchett,Terry Pratchett,1948-04-28,"in Beaconsfield, Buckinghamshire, England, The United Kingdom",78,The United Kingdom,Other,Terry Pratchett,1.0
+http://quotes.toscrape.com/author/J-D-Salinger,J.D. Salinger,1919-01-01,"in Manhattan, New York, The United States",107,The United States,Other,J.D. Salinger,1.0
+http://quotes.toscrape.com/author/George-Carlin,George Carlin,1937-05-12,"in New York, New York, The United States",89,The United States,Other,George Carlin,1.0
+http://quotes.toscrape.com/author/John-Lennon,John Lennon,1940-10-09,"in Liverpool, England, The United Kingdom",85,The United Kingdom,Other,John Lennon,1.0
+http://quotes.toscrape.com/author/W-C-Fields,W.C. Fields,1880-01-29,"in Darby, Pennsylvania, The United States",146,The United States,Other,W.C. Fields,1.0
+http://quotes.toscrape.com/author/Ayn-Rand,Ayn Rand,1905-02-02,"in St. Petersburg, Russian Federation",121,Russian Federation,Other,Ayn Rand,1.0
+http://quotes.toscrape.com/author/Jimi-Hendrix,Jimi Hendrix,1942-11-27,"in Seattle, Washington, The United States",83,The United States,Other,Jimi Hendrix,1.0
+http://quotes.toscrape.com/author/J-M-Barrie,J.M. Barrie,1860-05-09,"in Kirriemuir, Angus, Scotland, The United Kingdom",166,The United Kingdom,Other,J.M. Barrie,1.0
+http://quotes.toscrape.com/author/E-E-Cummings,E.E. Cummings,1894-10-14,"in Cambridge, Massachusetts, The United States",131,The United States,Other,E.E. Cummings,1.0
+http://quotes.toscrape.com/author/Khaled-Hosseini,Khaled Hosseini,1965-03-04,"in Kabul, Afghanistan",61,Afghanistan,Other,Khaled Hosseini,1.0
+http://quotes.toscrape.com/author/Harper-Lee,Harper Lee,1926-04-28,"in Monroeville, Alabama, The United States",100,The United States,Other,Harper Lee,1.0
+http://quotes.toscrape.com/author/Madeleine-LEngle,Madeleine L'Engle,1918-11-29,"in New York City, New York, The United States",107,The United States,Other,Madeleine L'Engle,1.0
