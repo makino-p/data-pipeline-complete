@@ -90,6 +90,7 @@ pip install bs4 numpy pandas requests
 
 | File | Description |
 |---|---|
+| `.git` | Generated output |
 | `authors_clean.csv` | Generated output |
 | `final_report.xlsx` | Generated output |
 | `insights.json` | Generated output |
@@ -103,7 +104,7 @@ pip install bs4 numpy pandas requests
 
 - **Lines of code**: 362
 - **Functions**: 14
-- **Output files**: 6
+- **Output files**: 7
 
 ---
 
